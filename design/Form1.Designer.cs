@@ -28,6 +28,7 @@
         /// </summary>
         private void InitializeComponent()
         {
+            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(Form1));
             button1 = new Button();
             button2 = new Button();
             button3 = new Button();
@@ -75,7 +76,7 @@
             button2.ForeColor = SystemColors.ActiveCaptionText;
             button2.Location = new Point(2, 117);
             button2.Name = "button2";
-            button2.Size = new Size(126, 44);
+            button2.Size = new Size(128, 44);
             button2.TabIndex = 1;
             button2.Text = "MC";
             button2.UseVisualStyleBackColor = false;
@@ -350,6 +351,7 @@
             // 
             AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
+            BackgroundImage = (Image)resources.GetObject("$this.BackgroundImage");
             ClientSize = new Size(556, 482);
             Controls.Add(button29);
             Controls.Add(button28);
